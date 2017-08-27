@@ -1,5 +1,3 @@
-# Google Summer of Code 2017
-
 This project has been started thanks to Google and the Google Summer of Code 2017 initiative.
 
 ## Abstract
